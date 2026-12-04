@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime-qXqUbbKo.js";import{X as t,Z as n}from"./assistant-ui-vendor-BK56D_qA.js";import{Df as r,G as i}from"./dashboard-core-C1oWcIz6.js";var a=r(),o=e(n(),1),s=t(),c=(0,o.memo)(function(e){let t=(0,a.c)(2),n;return t[0]===e?n=t[1]:(n=(0,s.jsx)(i,{...e}),t[0]=e,t[1]=n),n});export{c as t};
